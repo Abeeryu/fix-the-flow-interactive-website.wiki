@@ -3,6 +3,7 @@ Welcome to the fix-the-flow-interactive-website wiki!
 Ons groepje bestaat uit : Abeer Younes en Akiko Schermer. In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien.
 
 [1. Analyseren](https://github.com/Abeeryu/fix-the-flow-interactive-website/wiki/1.-Analyseren)
+[2. Ontwerpen](https://github.com/Abeeryu/fix-the-flow-interactive-website/wiki/2.-Ontwerpen)
 
 
 
