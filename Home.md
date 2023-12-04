@@ -8,5 +8,7 @@ Ons groepje bestaat uit : Abeer Younes en Akiko Schermer. In deze wiki laten we 
 
 [3. Bouwen](https://github.com/Abeeryu/fix-the-flow-interactive-website/wiki/3.-Bouwen)
 
+[4. Integreren](https://github.com/Abeeryu/fix-the-flow-interactive-website/wiki/4.-Integreren)
+
 
 
